@@ -10,8 +10,8 @@ window.PAPER_DATA = {
     shortTitle: "Personality Shapes Gender Bias in LLM Narratives",
     arxivId: "2604.23600v2",
     arxivUrl: "https://arxiv.org/abs/2604.23600",
-    githubUrl: "https://github.com/anonymous/personality-gender-bias",
-    huggingFaceUrl: "https://huggingface.co/datasets/anonymous/personality-gender-bias",
+    githubUrl: "https://github.com/ShreyaGautamm/personality-gender-bias",
+    huggingFaceUrl: "https://huggingface.co/datasets/krtanay/Personality-Gendered-Artifacts",
     authors: [
       { name: "Tanay Kumar*", affil: "Politecnico di Milano", email: "tanay.kumar@mail.polimi.it", lead: true },
       { name: "Shreya Gautam*", affil: "Politecnico di Milano", email: "shreya.gautam@mail.polimi.it", lead: true },

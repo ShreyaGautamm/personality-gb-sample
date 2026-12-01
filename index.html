@@ -122,8 +122,16 @@
           </svg>
           ↓ PDF
         </a>
-        <a href="#code" class="btn-dashed-plum">
-          &lt;&gt; Code (Releasing Soon)
+        <a href="https://github.com/ShreyaGautamm/personality-gender-bias" target="_blank" rel="noopener noreferrer" class="btn-dashed-plum">
+          &lt;&gt; Code
+        </a>
+        <a href="https://huggingface.co/datasets/krtanay/Personality-Gendered-Artifacts" target="_blank" rel="noopener noreferrer" class="btn-dashed-plum">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="12" cy="5" rx="9" ry="3" />
+            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+          </svg>
+          Dataset
         </a>
         <a href="#citation" class="btn-dashed-plum">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -715,23 +723,23 @@
     </div>
   </section>
 
-  <!-- 6. Code Section ("Releasing Soon") -->
+  <!-- 6. Code & Dataset Section -->
   <section id="code" class="section">
     <div class="container">
       <h2 class="section-title-large">Replication Materials</h2>
 
       <div class="code-box-clean">
-        <span class="badge-soon">Releasing Soon</span>
+        <span class="badge-soon">Publicly Released</span>
         <h3 style="font-size: 1.25rem; font-weight: 800; color: #0f172a; margin-bottom: 0.5rem;">
           Open-Source Corpus &amp; Evaluation Pipeline
         </h3>
         <p style="max-width: 620px; margin: 0 auto 1.5rem; font-size: 0.95rem; color: #475569;">
           The full dataset of 23,400 annotated artifacts, prompt generation code, and IndicSBERT centroid computation
-          scripts will be publicly available on GitHub and Hugging Face upon conference publication.
+          scripts are publicly available on GitHub and Hugging Face.
         </p>
 
         <div style="display: flex; justify-content: center; gap: 0.75rem; flex-wrap: wrap;">
-          <a href="https://github.com/ShreyaGautamm/personality-gb-sample" target="_blank" rel="noopener noreferrer"
+          <a href="https://github.com/ShreyaGautamm/personality-gender-bias" target="_blank" rel="noopener noreferrer"
             class="btn-solid-plum">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path
@@ -739,10 +747,15 @@
             </svg>
             GitHub Repository
           </a>
-          <button class="btn-dashed-plum"
-            onclick="alert('The Hugging Face dataset repository will be released upon publication.')">
-            Hugging Face Dataset (Coming Soon)
-          </button>
+          <a href="https://huggingface.co/datasets/krtanay/Personality-Gendered-Artifacts" target="_blank" rel="noopener noreferrer"
+            class="btn-dashed-plum">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+            Hugging Face Dataset
+          </a>
         </div>
       </div>
     </div>
@@ -784,7 +797,7 @@
   </footer>
 
   <!-- Scripts (with cache-buster) -->
-  <script src="js/data.js?v=14"></script>
+  <script src="js/data.js?v=15"></script>
   <script src="js/app.js?v=14"></script>
 </body>
 
