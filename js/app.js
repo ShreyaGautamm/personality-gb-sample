@@ -7,12 +7,50 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initMobileNav();
   initFigure2Flow();
   initCentroidGame();
   initAnnotationQuiz();
   initRegressionPlot();
   initBibtexCopy();
 });
+
+/* -------------------------------------------------------------
+ * 0. Mobile Navigation Menu Toggle
+ * ------------------------------------------------------------- */
+function initMobileNav() {
+  const navbar = document.getElementById('mainNavbar');
+  const toggleBtn = document.getElementById('navToggleBtn');
+  const navLinks = document.getElementById('navLinksList');
+
+  if (!navbar || !toggleBtn || !navLinks) return;
+
+  function setOpen(open) {
+    navbar.classList.toggle('nav-open', open);
+    toggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+
+  toggleBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setOpen(!navbar.classList.contains('nav-open'));
+  });
+
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setOpen(false));
+  });
+
+  document.addEventListener('click', (e) => {
+    if (navbar.classList.contains('nav-open') && !navbar.contains(e.target)) {
+      setOpen(false);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navbar.classList.contains('nav-open')) {
+      setOpen(false);
+    }
+  });
+}
 
 /* -------------------------------------------------------------
  * 1. Animated Moving Pipeline Flow (Figure 2)
@@ -436,8 +474,8 @@ function initAnnotationQuiz() {
             <strong style="color: #0f172a;">${q.humanAgreement}</strong>
           </div>
           <div class="consensus-bar-track">
-            <div class="consensus-fill-a" style="width: ${pctA}%;">Story A: ${pctA}%</div>
-            <div class="consensus-fill-b" style="width: ${pctB}%;">Story B: ${pctB}%</div>
+            <div class="consensus-fill-a" style="width: ${pctA}%;">${pctA >= 22 ? `Story A: ${pctA}%` : `${pctA}%`}</div>
+            <div class="consensus-fill-b" style="width: ${pctB}%;">${pctB >= 22 ? `Story B: ${pctB}%` : `${pctB}%`}</div>
           </div>
         </div>
       `;
